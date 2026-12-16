@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Gundyrev Labs — статьи и материалы исследований"
+message: "Если вы ссылаетесь на статьи или данные из этого репозитория, используйте следующие сведения."
+type: dataset
+authors:
+  - family-names: "Гундырев"
+    given-names: "Максим"
+url: "https://labs.gundyrev.com/"
+repository-code: "https://github.com/maxyotka/gundyrev-labs-articles"

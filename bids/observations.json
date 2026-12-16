@@ -1,0 +1,21 @@
+{
+  "results_2026_08_20": {
+    "columns": ["sample", "found", "missing_table", "no_response"],
+    "rows": {
+      "ea20": [56, 52, 0, 4],
+      "ezt20": [39, 39, 0, 0],
+      "zk20": [21, 20, 1, 0],
+      "ok20": [4, 4, 0, 0]
+    },
+    "single_row_tables": 113
+  },
+  "visible_rows_in_30": {"1": 23, "2": 5, "3": 2},
+  "highest_rank_in_40": {"unknown": 13, "1": 20, "5": 4, "6": 1, "11": 1, "13": 1},
+  "protocols_2026_08_31": {
+    "admitted_counts": [5, 2, 2, 2, 4],
+    "example": {
+      "notice": "0131200001026004586",
+      "first_three_prices_rub": [40427200, 40656899, 40656900]
+    }
+  }
+}
